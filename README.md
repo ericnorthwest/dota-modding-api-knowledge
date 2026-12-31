@@ -25,6 +25,7 @@
 - docs/06-validation-checklist.md — критерии тестирования и выпуска.
 - docs/07-known-pitfalls.md — распространённые ошибки и диагностика.
 - docs/08-rag-ingestion.md — как индексировать базу в RAG.
+- vendor/dota2-mod-manager/ — полный upstream AI Skill Dota 2 Mod Manager и справочники под GPL-3.0; исходная лицензия включена.
 - vendor/panorama-types/ — upstream TypeScript declarations ModDota под MIT.
 - SOURCES.md — происхождение, версии, лицензии и ссылки.
 
