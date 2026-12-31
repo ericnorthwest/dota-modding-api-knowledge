@@ -13,7 +13,8 @@ Use this repository as a documentation corpus, not as a fine-tuning dataset. Pre
 7. docs/03-panorama-ui.md
 8. docs/06-validation-checklist.md
 9. docs/07-known-pitfalls.md
-10. vendor/panorama-types/types/ declarations for code-level retrieval.
+10. vendor/dota2-mod-manager/skills/dota2-modding/SKILL.md and its references for cosmetic-mod workflows.
+11. vendor/panorama-types/types/ declarations for code-level retrieval.
 
 ## Chunking
 
