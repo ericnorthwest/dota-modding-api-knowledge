@@ -7,6 +7,9 @@
   "ingestion": {
     "recommended": [
       "AGENTS.md",
+      "vendor/dota2-mod-manager/skills/dota2-modding/SKILL.md",
+      "vendor/dota2-mod-manager/skills/dota2-modding/SETUP.md",
+      "vendor/dota2-mod-manager/skills/dota2-modding/references/",
       "docs/00-scope-and-terminology.md",
       "docs/04-panorama-api-inventory.md",
       "docs/05-inventory-hud-feasibility.md",
@@ -38,7 +41,9 @@
     {
       "repository": "dota2modmanager/dota2-mod-manager",
       "commit": "3c93101107d71a48935e93840e97294a1e4f3288",
-      "checked_at": "2026-12-31"
+      "checked_at": "2026-12-31",
+      "license": "GPL-3.0",
+      "vendored_path": "vendor/dota2-mod-manager/"
     },
     {
       "repository": "ModDota/TypeScriptDeclarations",
