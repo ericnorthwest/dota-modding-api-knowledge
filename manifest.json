@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "project": "dota-modding-api-knowledge",
+  "version": "0.1.0",
+  "checked_at": "2026-12-31",
+  "primary_task": "Dota 2 Inventory Tracker HUD feasibility and implementation research",
+  "ingestion": {
+    "recommended": [
+      "AGENTS.md",
+      "docs/00-scope-and-terminology.md",
+      "docs/04-panorama-api-inventory.md",
+      "docs/05-inventory-hud-feasibility.md",
+      "docs/01-vpk-source2.md",
+      "docs/02-dota2-mod-manager-modkit.md",
+      "docs/03-panorama-ui.md",
+      "docs/06-validation-checklist.md",
+      "docs/07-known-pitfalls.md",
+      "vendor/panorama-types/types/api.d.ts",
+      "vendor/panorama-types/types/panels.d.ts",
+      "vendor/panorama-types/types/enums.generated.d.ts",
+      "vendor/panorama-types/types/events.generated.d.ts"
+    ],
+    "chunking": {
+      "target_tokens": 700,
+      "overlap_tokens": 100,
+      "split_by": "markdown_headings",
+      "keep_typescript_signatures_intact": true
+    }
+  },
+  "evidence_labels": [
+    "DOCUMENTED",
+    "RUNTIME-VERIFIED",
+    "UNVERIFIED",
+    "UNSUPPORTED",
+    "VERSION-SENSITIVE"
+  ],
+  "upstream": [
+    {
+      "repository": "dota2modmanager/dota2-mod-manager",
+      "commit": "3c93101107d71a48935e93840e97294a1e4f3288",
+      "checked_at": "2026-12-31"
+    },
+    {
+      "repository": "ModDota/TypeScriptDeclarations",
+      "commit": "df7722b560d5c616f7b2f6be42480aa5053baec8",
+      "checked_at": "2026-12-31",
+      "license": "MIT"
+    },
+    {
+      "repository": "ValveResourceFormat/ValveResourceFormat",
+      "commit": "f697be6fe0b9cdbf3add8985ddbcf910c89e7725",
+      "checked_at": "2026-12-31",
+      "license": "MIT"
+    },
+    {
+      "repository": "ModDota/API",
+      "commit": "570fff43db9165e24a745cc511a9f3562d8f30a8",
+      "checked_at": "2026-12-31",
+      "role": "legacy; README redirects to current TypeScriptDeclarations"
+    }
+  ]
+}
