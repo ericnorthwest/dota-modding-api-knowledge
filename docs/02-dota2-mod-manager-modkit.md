@@ -5,7 +5,7 @@
 Dota 2 Mod Manager is an open-source modding platform and mod manager. Its current repository includes an AI skill at:
 https://github.com/dota2modmanager/dota2-mod-manager/tree/main/skills/dota2-modding
 
-Read that upstream skill and its references before cosmetic Dota mod work. This document is a compact index, not a replacement.
+A pinned copy of the complete skill and its references is included locally under vendor/dota2-mod-manager/skills/dota2-modding/. Read that copy first; check the upstream link for later changes. This document is a compact index, not a replacement.
 
 ## Setup facts from upstream skill (checked 2026-12-31)
 
