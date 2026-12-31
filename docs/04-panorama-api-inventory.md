@@ -18,7 +18,6 @@ The declarations expose these methods on the player binding (Players in Panorama
     GetTeam(iPlayerID: PlayerID): DOTATeam_t;
     GetSelectedHeroID(iPlayerID: PlayerID): HeroID;
     GetPlayerSelectedHero(iPlayerID: PlayerID): string;
-    GetPlayerIDsOnTeam(nTeam: DOTATeam_t): PlayerID[];
 
 GetPlayerHeroEntityIndex returns the entity index of the hero controlled by that player. Always validate the returned index before using it.
 
@@ -27,6 +26,7 @@ GetPlayerHeroEntityIndex returns the entity index of the hero controlled by that
 The declarations expose:
 
     GetPlayerItems(nPlayerID: PlayerID): ItemEntityIndex[];
+    GetPlayerIDsOnTeam(nTeam: DOTATeam_t): PlayerID[];
     GetScreenWidth(): number;
     GetScreenHeight(): number;
     WorldToScreenX(x: number, y: number, z: number): number;
