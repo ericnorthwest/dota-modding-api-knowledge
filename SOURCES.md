@@ -11,7 +11,9 @@ Checked on 2026-12-31. Commit hashes are pinned where available so the corpus ca
 - Setup: https://github.com/dota2modmanager/dota2-mod-manager/blob/main/skills/dota2-modding/SETUP.md
 - Relevant references: references/how-mods-work.md, references/tools.md, references/testing.md, references/pitfalls.md, references/ui-pictures.md
 - License: GPL-3.0 in the upstream repository.
-- This knowledge base summarizes and points to upstream material; it does not redistribute the Dota 2 Mod Manager source code or full skill.
+- Vendored: the original AI skill, SETUP.md, all reference Markdown files and scripts/README.md are included under vendor/dota2-mod-manager/skills/dota2-modding/.
+- The upstream LICENSE is included at vendor/dota2-mod-manager/LICENSE. These vendored files remain under GPL-3.0; the root knowledge-base documents use the root MIT license.
+- No Dota 2 game assets or Mod Manager application source code are included.
 
 ## 2. Panorama TypeScript declarations
 
